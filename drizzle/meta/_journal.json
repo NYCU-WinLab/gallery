@@ -43,6 +43,13 @@
       "when": 1792768709935,
       "tag": "0005_drop_tags",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796965515698,
+      "tag": "0006_faces_forget_deleted_member",
+      "breakpoints": true
     }
   ]
 }
