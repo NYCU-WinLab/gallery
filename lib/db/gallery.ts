@@ -98,6 +98,8 @@ export const faceLabelers = ["admin", "auto"] as const
 // admin named. labeledBy says who decided: admin, auto, or null when nobody
 // has. An admin may also set it to admin with no member, meaning "not
 // anyone to name" (a stranger, or not a face), which the matcher leaves be.
+// Deleting a member hands their faces back to nobody-decided (trigger
+// faces_forget_deleted_member, drizzle/0006), so they can be named again.
 export const faces = pgTable(
   "faces",
   {
